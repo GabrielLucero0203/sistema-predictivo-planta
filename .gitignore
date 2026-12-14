@@ -1,0 +1,25 @@
+# Archivos compilados y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Configuraciones locales de Streamlit y secretos
+.streamlit/secrets.toml
+
+# Configuraciones locales del editor (VS Code)
+.vscode/
+
+# Archivos temporales del sistema operativo (Windows / macOS)
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Notebooks de prueba local
+.ipynb_checkpoints/
